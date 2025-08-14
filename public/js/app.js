@@ -1,0 +1,21 @@
+console.log("EduHack App inicializada");
+
+function postData(url = "", data = {}) {
+    return fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+    }).then(res => res.json());
+}
+
+function getData(url = "") {
+    return fetch(url).then(res => res.json());
+}
+
+function putData(url = "", data = {}) {
+    return fetch(url, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+    }).then(res => res.json());
+}

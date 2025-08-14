@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EduHack</title>
+    <script src="js/app.js"></script>
+    <script src="js/participantes.js"></script>
+    <script src="js/retos.js"></script>
+    <script src="js/equipos.js"></script>
+    <script src="js/hackthons.js"></script>
+    <script src="js/matcheos.js"></script>
+</head>
+<body>
+    <h1>EduHack Panel</h1>
+
+    <h2>Registrar Estudiante</h2>
+    <input id="estudianteNombre" placeholder="Nombre">
+    <input id="estudianteEmail" placeholder="Email">
+    <input id="estudianteNivel" placeholder="Nivel">
+    <input id="estudianteGrado" placeholder="Grado">
+    <input id="estudianteInstitucion" placeholder="Institución">
+    <input id="estudianteTiempo" type="number" placeholder="Horas disponibles">
+    <input id="estudianteHabilidades" placeholder="Habilidades separadas por coma">
+    <button onclick="registrarEstudiante()">Registrar</button>
+
+    <h2>Registrar Mentor</h2>
+    <input id="mentorNombre" placeholder="Nombre">
+    <input id="mentorEmail" placeholder="Email">
+    <input id="mentorNivel" placeholder="Nivel">
+    <input id="mentorEspecialidad" placeholder="Especialidad">
+    <input id="mentorExperiencia" type="number" placeholder="Años de experiencia">
+    <input id="mentorDisponibilidad" placeholder="Disponibilidad">
+    <button onclick="registrarMentor()">Registrar</button>
+
+    <h2>Crear Reto Real</h2>
+    <input id="retoRealTitulo" placeholder="Título">
+    <input id="retoRealDescripcion" placeholder="Descripción">
+    <input id="retoRealComplejidad" placeholder="Complejidad">
+    <input id="retoRealAreas" placeholder="Áreas separadas por coma">
+    <input id="retoRealEntidad" placeholder="Entidad colaboradora">
+    <button onclick="crearRetoReal()">Crear</button>
+
+    <h2>Crear Reto Experimental</h2>
+    <input id="retoExpTitulo" placeholder="Título">
+    <input id="retoExpDescripcion" placeholder="Descripción">
+    <input id="retoExpComplejidad" placeholder="Complejidad">
+    <input id="retoExpAreas" placeholder="Áreas separadas por coma">
+    <input id="retoExpEnfoque" placeholder="Enfoque Pedagógico">
+    <button onclick="crearRetoExperimental()">Crear</button>
+
+    <h2>Crear Equipo</h2>
+    <input id="equipoNombre" placeholder="Nombre del equipo">
+    <input id="equipoHackathonId" placeholder="ID Hackathon">
+    <input id="equipoParticipantes" placeholder="IDs participantes separados por coma">
+    <button onclick="crearEquipo()">Crear</button>
+
+    <h2>Asignar Reto a Equipo</h2>
+    <input id="asignarEquipoId" placeholder="ID equipo">
+    <input id="asignarRetoId" placeholder="ID reto">
+    <button onclick="asignarReto()">Asignar</button>
+
+    <h2>Crear Hackathon</h2>
+    <input id="hackathonNombre" placeholder="Nombre">
+    <input id="hackathonInicio" placeholder="Fecha inicio">
+    <input id="hackathonFin" placeholder="Fecha fin">
+    <input id="hackathonLugar" placeholder="Lugar">
+    <button onclick="crearHackathon()">Crear</button>
+
+    <h2>Generar Matcheos Automágicos</h2>
+    <input id="matchHackathonId" placeholder="ID Hackathon">
+    <button onclick="generarMatcheo()">Generar</button>
+
+</body>
+</html>
